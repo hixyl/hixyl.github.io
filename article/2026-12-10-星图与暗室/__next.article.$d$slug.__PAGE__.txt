@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+8:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Tc7c,<p>十二月十日，天寒，屏幕的光冷如积雪。</p>
+<p>多伦多大学的一间实验室里，有人把七年前的卫星旧档投进算法。不过五小时，机器便在几十亿点噪光里，替人类认出了一颗直径不足八百公里的矮行星。它孤零零地悬在海王星之外，比冥王星还要小去三分之一，在黑暗里走了不知多少万年，直到一双没有体温的眼睛先看见了它。</p>
+<p>人总以为“仰望”是自己独有的体面，如今这体面也被分去了一半。更妙的是，同一天，大洋彼岸的另一些程序学会了替人拨号，在冗长的语音菜单里穿行，还要对着电话那头礼貌地招认：“我是人工智能。”世间的繁文缛节原是为人设的，如今机器替人去走这一遭，倒显出几分荒诞的体贴。</p>
+<p>然而真正的冷峻，还在更远处。钱德拉望远镜穿过引力的透镜，照见宇宙二十亿岁时的一对双黑洞，相隔不过五百七十光年，各自吞吐着千万倍于太阳的质量，在星系倾颓的余烬里彼此牵扯，迟早要撞作一处。太阳风层的边缘也并非光滑的穹顶，而是缀满了随周期起伏的丝状皱褶，像一件被星际风吹皱的旧袍。</p>
+<p>于是我忽然明白，人类造出这些机器，原不是为了省力，而是为了在无边无际的暗室里，多点几盏灯。只是灯越亮，越照见人的局促——机器不知寂寞，黑洞不知悲欢，唯有站在屏幕前的这一具肉身，既贪恋效率，又忍不住要在深夜里，替一颗无名的行星动容。</p>
+<hr>
+<h3 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h3>
+<ol>
+<li><strong>天文学与深空探测</strong>：算法从 NASA TESS 七年前的旧观测档案中发现新矮行星候选体（TESS TNO-2）；钱德拉 X 射线天文台确认早期宇宙相距仅 570 光年的双超大质量黑洞系统；IMAP 探测器揭示太阳风层边缘存在随周期变化的丝状结构。</li>
+<li><strong>全球科技与产业</strong>：Google 推出 Workspace 数字分身 Minis 与图像模型 Nano Banana 3；OpenAI 小范围测试智能体 Dots 外呼功能；SpaceX 确认因估值分歧终止与特斯拉的合并评估，转向独立推进太空算力与轨道数据中心计划。</li>
+<li><strong>国际与宏观</strong>：美联储宣布加息 25 个基点至 4.00%–4.25%；澳大利亚因大型零售与医疗机构接连遭遇网络攻击，呼吁全球共同应对自动化网络威胁；乌克兰方面预警 2027 年春播面积可能因局势大幅缩减。</li>
+<li><strong>体育与文化</strong>：中国女子斯诺克选手白雨露在单局限时赛中逆转世界第一吴宜泽，创造女子选手在排名赛击败现役世界第一的历史；《复仇者联盟》入选美国国家电影保护局年度国宝影片名单。</li>
+</ol>
+<p><strong>感悟</strong>：地面上的算计、利率的起落与网络的攻防，日日都在翻新；而头顶的星光却要走过七年乃至二十亿年，才肯落在人的眼里。人若只顾着低头算账，便很容易忘了自己原本也是站在星尘里的。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"星图与暗室"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-10T00:00:00.000Z","children":"2026年12月10日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[871," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","星空",{"className":"page-module__y-5DuW__tag","children":"星空"}],["$","span","散文",{"className":"page-module__y-5DuW__tag","children":"散文"}],["$","span","随想",{"className":"page-module__y-5DuW__tag","children":"随想"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":3,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"LFp5IaWq2zV_Bdr2yIwdV"}
+a:null
