@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+c:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+d:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+e:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+f:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+10:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:T174f,<p>当地时间十二月十二日，一家公司在代码托管平台上，一口气放出十二篇数学手稿，黎曼猜想的扩展形式、abc猜想、Schanuel猜想，都在其中。手稿连同证明材料，据称出自一款尚未公开的内部模型。转发的人配了一句“请欣赏”。</p>
+<p>请欣赏。好大的口气，也好轻的口气。一篇证明，向来是要人跪着读完、站起来挑刺的，如今被说成一件可以欣赏的摆设。欣赏什么？欣赏它写得长，欣赏它步骤齐全，欣赏它居然敢碰那些百年没人敢碰的题目？问题只剩一个，躲不掉：它说它证出来了，谁来验？</p>
+<p>数学这门手艺，奇就奇在一句话：对就是对，不对就是不对，不看出身。奴隶的算稿和皇帝的算稿，放在同一张桌上，一行错，满盘皆输。机器写的手稿与人写的没有两样，也得一行一行验。验算的人若偷懒，只挑眉毛看，只看标题亮不亮，那便不是证明，是广告。百年难题最不缺的就是声称证出来的人，缺的是肯花三个月、把每一行推导重新走一遍的人。后者不发帖，不配“请欣赏”，只在灯下骂一句“这里跳步了”。</p>
+<p>可笑的是，围观的人最爱跳过这一关。十二篇手稿摆出来，先数数目，再看题目，仿佛题目越老、手稿越多，事情就越大。数目和题目都不是证明。证明的标准从来不在作者是谁、题目有多大，而在有没有一个不认识你的人，能顺着你的路走到底，还挑不出错。走不完，路就不是路，只是一幅画着路的画。画得再像，也不能当饭吃。</p>
+<p>同一天，另有两件不喧哗的事，倒把这条规矩说得明白。一件是电。浙江三澳核电二号机组首次并网，十二时三十八分，电流进了网。并网不是宣布，电不会因为一句话就亮。频率要对，电压要稳，保护要灵，差一点，整张网都跟着抖。机器造得出来，还得过这一关：让它和千万户人家的灯、工厂的车床接上，出了事能断，开得起，也停得住。手稿要被验算，电网也要被验算，验法不同，理却一样——做出来不算数，接得上、撑得住才算数。</p>
+<p>另一件更贴身。海南有人把上百通道的接口植进了脑子里，成了省内首批临床应用，中心也揭了牌。这事听着玄，骨子里仍是老规矩：先在人身上试，试得通，试得出问题，试到医生敢签字，才配叫“临床”。没有签字，再灵的机器也只是一台摆在实验室里的仪器，不能替人做主。</p>
+<p>三件事摆在一起，我心里慢慢清楚了：这个时代最不缺的是“做出来”，最缺的是“验得过”。模型能写手稿，机组能发电，接口能植入，每一样都快得惊人；可快到最后，落点都回到最慢的那一步——有人肯一行行看，有人肯一伏一伏量，有人肯一个病人一个病人跟。慢的那一步没有捷径。谁跳过它，谁就是在拿旁人的灯、旁人的脑子、旁人的信任去赌。</p>
+<p>所以十二篇手稿最动人的地方，不在它碰了黎曼猜想，而在它逼着所有人重新回答那个老问题：一段话，你凭什么信它？凭它写得像，凭它数目多，凭转发它的人名气大，都不够。数学早把答案写在门上了：在我门前，步步验过，才许进来。机器要进来，也得走这扇门。门后没有观众席，只有一支笔，和不肯点头的人。</p>
+<h2 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h2>
+<p><strong>【重点】机器手稿与四处并网、植入</strong></p>
+<ul>
+<li>当地时间12月12日，一家公司公开12篇数学研究手稿及配套证明材料，涉及扩展黎曼猜想、abc猜想、Schanuel猜想等，据称出自一款尚未公开的内部模型；其负责人转发时只写“请欣赏”。真伪与价值，最终看能否被逐行复核。</li>
+<li>12月13日12时38分，中广核浙江三澳核电2号机组首次并网，为今年第4台并网机组，预计2027年投产后年发电超90亿千瓦时；同日国产量子计算操作系统发布。</li>
+<li>海南完成省内首批超百通道全侵入式脑机接口植入手术，省脑机接口临床示范中心揭牌。</li>
+</ul>
+<p><strong>【重点】国际会议与突发事件</strong></p>
+<ul>
+<li>12月13日，中国领导人离京赴迈阿密出席二十国集团领导人第二十一次峰会；俄罗斯总统将以视频方式出席。同一天，美国签署短期拨款法案，避免政府停摆；加拿大与印度就贸易协定及防务合作发表一致表态。</li>
+<li>塞尔维亚军工厂爆炸事故死亡人数升至11人、受伤1772人，全国哀悼三天；20余名受伤中方人员均无生命危险。沙特主导联军称拦截一架无人机；胡塞武装称对沙特实施多次行动。巴基斯坦西南部枪手袭击致8名士兵与1名平民死亡。</li>
+<li>英国原子能管理局遭遇网络安全事件；美国总统指责乌克兰总统阻碍结束俄乌冲突的努力。</li>
+</ul>
+<p><strong>【一般】产业与民生数字</strong></p>
+<ul>
+<li>中国信通院：11月国内手机出货量2090.3万部，同比下降30.7%；1至11月累计2.39亿部，同比下降15.2%。</li>
+<li>多地启动低温雨雪冰冻灾害四级应急响应，长三角铁路部分线路列车临时停运；南水北调工程累计向北方调水929亿立方米。</li>
+</ul>
+<p><strong>随感</strong></p>
+<p>这一天最值得记的，不是哪台机器又快了，而是三台机器同时撞上同一道门：手稿要验算，电网要并网对频，植入要临床签字。快是本事，验得过才是资格。往后看新闻，我先不问“它做出了什么”，先问“谁验的，验到哪一步”——问出这句，许多热闹就现了原形。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"谁来验算"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-13T00:00:00.000Z","children":"2026年12月13日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[1617," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",6," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","数学手稿",{"className":"page-module__y-5DuW__tag","children":"数学手稿"}],["$","span","并网",{"className":"page-module__y-5DuW__tag","children":"并网"}],["$","span","脑机接口",{"className":"page-module__y-5DuW__tag","children":"脑机接口"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6"]}],"$L7"]}]}],"$L8"],["$L9","$La"],"$Lb"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Gl4imCz61McT2u0WxP_iU"}
+5:["$","$Lc",null,{}]
+6:["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]
+7:["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$Ld",null,{"headings":[{"level":2,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]
+8:["$","$Le",null,{}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}]
+a:["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]
+b:["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]
+11:null
