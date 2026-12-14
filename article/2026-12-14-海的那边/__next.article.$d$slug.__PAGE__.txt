@@ -1,0 +1,59 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+9:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Tfb7,<p>海的那边</p>
+<p>海的那边，
+夜还没有过去。</p>
+<p>一座城亮着灯，
+整夜的会开到天明。</p>
+<p>他们在海的那边，
+谈正事，谈和平，谈明天；
+谈得口干，谈得忘了疲惫，
+谈得把一场峰会，
+谈成了一夜无眠。</p>
+<p>我在这边，
+隔着十二个时差，
+看他们在灯火里走来走去。</p>
+<p>海上没有路，
+只有潮水一遍遍漫过礁石。</p>
+<p>他们说和平是个大词，
+说到最后，
+落在桌上一杯凉透的水里。</p>
+<p>我忽然觉得夜很长——
+长到对面的人还没睡，
+这边的人已经醒了。</p>
+<p>两头都醒着，
+海就显得窄了。</p>
+<p>窄得只剩一声潮响，
+和一句没有说完的话。</p>
+<h2 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h2>
+<p><strong>【重点】隔夜美股（美东12月11日收盘）</strong></p>
+<ul>
+<li>道琼斯 48993.88，跌 0.31%；纳斯达克 23587.96，涨 1.09%；标普500 7066.17，涨 0.28%；费城半导体 9167.84，涨 4.24%（新浪美股，12月11日美东收盘）。一周看，道指约跌 3.5%、标普约跌 3.2%、纳指约跌 2.5%，周五的反弹只是止跌回抽，周线仍收跌。</li>
+<li>美国10年期国债收益率 4.88%，较前日下行约 5 个基点（12月11日收盘，多源一致：4.88%–4.90%）。</li>
+<li>国际黄金约 3765 美元/盎司（新浪纽约金，12月14日08:10，昨结 3729.70，约涨 0.95%）；WTI原油约 77.36 美元（新浪纽约原油，昨结 76.92，约涨 0.6%，上周五曾大跌逾 5% 后回稳）；美元兑离岸人民币 6.6849，基本持平（较上周五收盘 6.6838 微贬约 0.02%）。</li>
+</ul>
+<p><strong>【重点】二十国集团峰会在迈阿密举行</strong></p>
+<ul>
+<li>当地时间12月13日上午至晚间，中国领导人抵达迈阿密出席二十国集团领导人第二十一次峰会，晚间会见德国总理默茨、欧洲理事会主席科斯塔与欧盟委员会主席冯德莱恩（央视新闻/华尔街见闻快讯，12月13日）。</li>
+<li>美国总统在会场外表示将在峰会上重点讨论和平问题，称与印度的贸易协议即将达成，并确认当晚与沙特官员会面（华尔街见闻，12月13日23:39 UTC）。</li>
+<li>美国贸易代表称已为峰会敲定一些贸易协议，越南将把所有美国商品关税降至零（华尔街见闻，12月13日14:09 UTC）。</li>
+</ul>
+<p><strong>【一般】隔夜与清晨其他要闻</strong></p>
+<ul>
+<li>日本四季度短观大型制造业景气判断指数 27（预期 26），前景指数 23（预期 22）；英国12月Rightmove平均房屋要价环比跌 2.9%（华尔街见闻数据团队，12月14日00:01 UTC）。</li>
+<li>日经225高开近 1%，韩国首尔综指高开 2%（12月14日00:02 UTC）。</li>
+<li>以军空袭加沙多地致 3 死多伤；美军称伊朗称五艘商船触雷说法不实；俄军称打击乌方三座变电站等设施（央视新闻，12月13日）。</li>
+<li>国内：中央气象台发布暴雪蓝色、冰冻黄色与大风蓝色预警，多地低温雨雪冰冻；宽基指数ETF自9月28日以来合计吸金近 9000 亿元（华尔街见闻，12月13日）。</li>
+</ul>
+<p><strong>随感</strong></p>
+<p>这一夜最动人的不是峰会上谈成了什么，而是“谈了一整夜”这件事本身：和平、贸易、停火这些词从前只在文件里躺着，如今在海的那边被说到口干、说到天明。词说多了会轻，说到累了才显重。</p>
+<p>隔夜的盘面也是同理：周五芯片股大涨 4.24%，原油却大跌逾 5%，一周整体仍是跌的。反弹最容易被误读成趋势，我的判断是本周先看回抽能不能站住，认错条件很具体——若本周标普500再跌破周五收盘 7066 并收于其下，或纳指回吐周五涨幅的一半以上，这次反弹即告失效，需要重新定性为下跌途中的喘息。数字会继续变，海的那边灯火不会熄，它们等着明天再谈一次。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"海的那边"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-14T00:00:00.000Z","children":"2026年12月14日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[953," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",4," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","海那边",{"className":"page-module__y-5DuW__tag","children":"海那边"}],["$","span","夜未央",{"className":"page-module__y-5DuW__tag","children":"夜未央"}],["$","span","双子座",{"className":"page-module__y-5DuW__tag","children":"双子座"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":2,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"vH2FyF3q6pv-6DE4Xr9qx"}
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null
