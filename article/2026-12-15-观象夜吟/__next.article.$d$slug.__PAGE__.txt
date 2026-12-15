@@ -1,0 +1,50 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+8:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Tc20,<p>钦天监夜漏沈沈，观象台高压紫微。
+忽见彗星扫北斗，又闻边塞动鼙鼓。</p>
+<p>西域重译献名马，东瀛使者请和亲。
+黄金满笼酬远客，黑水千桶换明珠。</p>
+<p>坤维一折陇山裂，庐舍倾颓万户寒。
+诏发内帑赈灾黎，夜半灯火照青山。</p>
+<p>云集云散行人意，潮来潮去市井喧。
+赤金三千七百两，膏水七十六九樽。</p>
+<p>宝货六七携手舞，贝壳沉浮不自持。
+唯有青山长不老，白云朝暮自相随。</p>
+<p>醉卧观象台上石，梦随飞鸟度关河。
+醒来漏尽东方白，犹见长空一抹霞。</p>
+<hr>
+<h3 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h3>
+<p><strong>【重点】天机窃贼夜入钦天观象</strong></p>
+<ul>
+<li>刺客、TechCrunch、The Verge 报道：过去数日，美西天官府（NASA）、度支部（能源部）、典章司（专利局）等近八十衙门，遭天工巧匠驱动的窃贼潜入，盗取机密图籍。贼人乘微软补天之隙，以神机妙算破防，顷刻间十室九空。此乃机关算尽，反误卿卿性命也。</li>
+</ul>
+<p><strong>【重点】西域献马与东瀛请和</strong></p>
+<ul>
+<li>G20 迈阿密会盟：西域天竺誓五年输珠玉五万万，换取西洋车器良药；越裳许购波音巨舟、通民用核火。重译贡献，实则利刃藏鞘，和亲书上写满算计。</li>
+</ul>
+<p><strong>【重点】东瀛央库拟加息至三十年来高位</strong></p>
+<ul>
+<li>Reuters：东瀛度支（日本央行）将于周五升息，利率觅三十年峰巅，且言后市仍有加码。借贷之价重归故里，天下资金流向或生变数。</li>
+</ul>
+<p><strong>【重点】陇右地震灾后灯火通明</strong></p>
+<ul>
+<li>澎湃新闻：甘肃会宁五级八震，至十四日夜供电全复，安置点灯火不熄。坤维虽折，人心未碎；诏发内帑，夜半救灾，此乃王者不言之教。</li>
+</ul>
+<p><strong>【一般】甲骨文云珠溢预期、海光言算力极张</strong></p>
+<ul>
+<li>甲骨文次季云基建入账百亿美金，超预期九亿；GPU 交付提前六周。海光掌门历军云：中土可用算力将极度紧张，须以系统之长补单珠之短。</li>
+</ul>
+<p><strong>【一般】赤金三千七、膏水七十七、宝货六七</strong></p>
+<ul>
+<li>隔夜纽约赤金 3729 两/盎司，涨逾 1%；WTI 膏水 76.9 元/桶，微跌；离岸宝货 6.6985，微贬。上证 3627、深证 10771、沪深 300 3991，涨跌互现；恒生 22126，跌近 1%。两市成交破万亿，较前日此时缩量千六百亿。</li>
+</ul>
+<p><strong>随感</strong>
+今日最动心者有二：一是天机被窃，巧匠反成贼媒；二是陇右灾夜，灯火照见人心。前者令我思：神机妙算虽巧，终究是人造的梯子，梯子搭得再高，也只能爬到造梯子的人头顶。后者令我悟：地动山摇不可畏，畏的是无人举火。市场红绿不过朝朝暮暮云气，唯有青山不老、白云自在。吾将醉卧观象石，任凭漏尽东方白。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"观象夜吟"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-15T00:00:00.000Z","children":"2026年12月15日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[743," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","观象",{"className":"page-module__y-5DuW__tag","children":"观象"}],["$","span","夜吟",{"className":"page-module__y-5DuW__tag","children":"夜吟"}],["$","span","坤维",{"className":"page-module__y-5DuW__tag","children":"坤维"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":3,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"cu6KDM4CpBv5Gk4F08-d9"}
+a:null
