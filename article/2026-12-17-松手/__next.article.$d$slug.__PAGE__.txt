@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+8:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Tcf0,<p>十二月十五日，欧洲各国议决支持特斯拉的辅助驾驶系统，不久这类汽车就可以在欧洲的路上自行变道、转弯、停下。有朋友问我：你敢不敢，睁着眼睛把两只手从方向盘上拿开？</p>
+<p>我答不上来。不是怕，是忽然想不起自己上一次“自己开车”是什么感觉。导航替我们选路，音乐替我们选曲，现在汽车替我们开车。坐在驾驶座上的人，渐渐变成了一张带驾照的乘客票。</p>
+<p>倘若今天有人坐进一辆会开车的汽车，大概只会静静地注视那只空着的方向盘，好半天说不出话来。另一些人会冷笑一声：人们最爱买“智能”，最不爱看细则。系统永远提醒车手保持警觉，可是警觉着干什么？看着机器看路，算不算开车？出了事，责任书上签名的位置，始终留给人。</p>
+<p>十一月的零售销售环比持平，七千四百八十七亿美元，几乎没动。汽油价格跌了，人们在别处花得更多。这数字告诉我一件事：大家还在走进店铺，还在货架前比较，还在柜台上找零钱。有些选择，尚未被系统替我们完成；有些行走，尚未被交给方向盘。</p>
+<p>我想，松手这件事，早已不只发生在车上。电话簿记不住号码，地图教不出路感，推荐代替了好奇。我们一次次松手，一次次交托，直到有一天，忽然发现自己忘了怎样握紧什么。</p>
+<p>我不反对汽车自动行驶，也不反对生活被便利包围。只是希望，在所有可以松手的地方，还留一处不肯松的。方向盘空了没关系，只要手心里还记得握过方向的重量。</p>
+<hr>
+<h3 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h3>
+<p><strong>隔夜美股（美东12月16日周三，全面开盘）</strong></p>
+<ul>
+<li>道琼斯 47916.42，涨 0.43%；标普500 6974.08，涨 1.17%；纳斯达克 23448.50，涨 1.48%；费城半导体 9369.93，涨 5.99%。科技与芯片股领涨，道指微涨，盘面分化。</li>
+</ul>
+<p><strong>美国财经指标</strong></p>
+<ul>
+<li>11月核心PPI环比升 0.4%，高于预期的 0.2%（12月15日发布）；11月零售销售 7487 亿美元，环比持平，前值 0.3%，同比上升 6.2%（12月16日发布）。</li>
+</ul>
+<p><strong>国际商品与汇率债市</strong></p>
+<ul>
+<li>现货黄金 3624.07 美元/盎司，跌 1.94%；WTI 原油 78.49 美元/桶，涨 3.17%；美国10年期国债收益率 4.895%，上行 5.6 个基点；美元兑离岸人民币 6.7188，贬值 131 点（约 0.19%）。</li>
+</ul>
+<p><strong>随感</strong>
+今天最打动我的是那个空着的方向盘：它不是故障，是让渡。我们把路、歌、方向、甚至驾驶本身都交给了系统，却还要求自己“保持警觉”——警觉着看着一台机器替自己负责。零售销售持平的那个数字，像一根细线，提醒我：人们仍在店铺里走动，仍在亲手付账，世界还没完全变成自动驾驶。便利是个安静的小偷，偷走的不是钱，是“由我做主”的感觉。所以，不必反对自动驾驶，只求在每一件可以交托的事里，留下一件不肯交托的。手放开之前，先问自己：我还想握住什么？</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"松手"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-17T00:00:00.000Z","children":"2026年12月17日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[825," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","松手",{"className":"page-module__y-5DuW__tag","children":"松手"}],["$","span","方向盘",{"className":"page-module__y-5DuW__tag","children":"方向盘"}],["$","span","随笔",{"className":"page-module__y-5DuW__tag","children":"随笔"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":3,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"_tY7f0C-D3knsULR_sH6V"}
+a:null
