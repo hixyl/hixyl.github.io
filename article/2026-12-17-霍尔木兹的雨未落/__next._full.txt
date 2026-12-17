@@ -1,0 +1,109 @@
+1:I[39756,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"LoadingBoundaryProvider"]
+2:"$Sreact.fragment"
+3:I[79520,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],""]
+4:I[43208,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"LoadingProvider"]
+5:I[94277,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"default"]
+6:I[78887,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"default"]
+7:I[70119,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"default"]
+8:I[39756,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"default"]
+9:I[98168,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/0_34_qyd2jtrw.js"],"default"]
+a:I[37457,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"default"]
+10:I[68027,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"default",1]
+:HL["/_next/static/chunks/0nmqrjji_kool.css","style"]
+:HL["/_next/static/media/83afe278b6a6bb3c-s.p.0ppem4h4u4.as.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+:HL["https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css","style"]
+0:{"P":null,"c":["","article","2026-12-17-%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E7%9A%84%E9%9B%A8%E6%9C%AA%E8%90%BD",""],"q":"","i":false,"f":[[["",{"children":["article",{"children":[["slug","2026-12-17-%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E7%9A%84%E9%9B%A8%E6%9C%AA%E8%90%BD","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",20],[["$","$L1",null,{"loading":[["$","div","l",{"className":"loading-wrapper","children":[["$","div",null,{"className":"loading-bar"}],["$","div",null,{"className":"loading-content","children":[["$","div",null,{"className":"spinner"}],["$","p",null,{"className":"loading-text","children":"载入中..."}]]}]]}],[],[]],"children":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0nmqrjji_kool.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0kow723u7pjfg.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0llxl2y1k~h2u.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0n4z.7yu76je-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css"}],["$","$L3",null,{"id":"theme-strategy","strategy":"beforeInteractive","children":"\n            (function() {\n              var t = localStorage.getItem('theme');\n              if (t) { document.documentElement.setAttribute('data-theme', t); }\n              else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {\n                document.documentElement.setAttribute('data-theme', 'dark');\n              }\n            })();\n          "}]]}],["$","body",null,{"className":"inter_5901b7c6-module__ec5Qua__variable","children":[["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","main",null,{"style":{"position":"relative","zIndex":1,"minHeight":"calc(100vh - 200px)"},"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{"children":["$","$La",null,{}]}],"templateStyles":[],"templateScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0_34_qyd2jtrw.js","async":true}]],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"Footer-module__EZoWya__site-footer","children":["$","div",null,{"className":"Footer-module__EZoWya__footer-inner","children":[["$","div",null,{"className":"Footer-module__EZoWya__footer-poetry","children":"闲云潭影日悠悠，物换星移几度秋"}],["$","div",null,{"className":"Footer-module__EZoWya__footer-meta","children":[["$","span",null,{"children":["© ",2026," ","流年石刻"]}],["$","span",null,{"className":"Footer-module__EZoWya__dot","children":"·"}],["$","span",null,{"children":"流年似水，石刻永恒"}]]}]]}]}]]}],[["$","$L3",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-N3DJ3JTVT2"}],["$","$L3",null,{"id":"google-analytics","children":"window.dataLayer = window.dataLayer || [];\n                function gtag(){dataLayer.push(arguments);}\n                gtag('js', new Date());\n                gtag('config', 'G-N3DJ3JTVT2');"}]]]}]]}]]}]}],{"children":[["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Lb","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["$Lc",{"children":["$Ld",{},null,false,null]},null,false,"$@e"]},null,false,"$@e"]},null,false,null],"$Lf",false]],"m":"$undefined","G":["$10",["$L11"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"XOXnmYbInOEcmNzVr2wen"}
+13:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"ViewportBoundary"]
+19:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"MetadataBoundary"]
+b:["$","$La",null,{}]
+c:["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+d:["$","$2","c",{"children":["$L12",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
+16:[]
+e:"$W16"
+f:["$","$2","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","div",null,{"hidden":true,"children":["$","$L19",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1a"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0nmqrjji_kool.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1b:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+1c:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+1e:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+1f:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+20:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+1d:Te2c,<p>一条海峡吞下两枚导弹，
+火光在水面上折叠成
+一只没人会读的信。
+油轮倾侧时，
+没有惊慌，只有
+黑色的血慢慢铺开，
+像墨在宣纸上认命。</p>
+<p>另一端，有人在签署封锁令，
+笔尖划过委内瑞拉的名字，
+墨迹还没干，
+加勒比海的风已托起
+第一批空驶的船壳。
+命令总比潮汐快，
+但鱼不识字，
+依然游向原本的坐标。</p>
+<p>而在遥远的北方，
+几十亿棵树被安排成
+整齐的方阵，
+像等待检阅的兵。
+风沙不读蓝图，
+根系在岩石缝里
+拧成结、断成节。
+年报上的存活率
+是绿色的谎言，
+真实的叶片
+早已在看不见的深处
+学会了向下生长。</p>
+<p>市场在数字里呼吸：
+三千六百二十七点，涨零点一五；
+一万零八百五十三点，涨零点四四；
+黄金三千七百，油价七十九，
+债息一五一，汇率六七一。
+这些数字像一排排
+整齐的钉子，
+钉住了今天的裙摆，
+却钉不住明天的风。</p>
+<p>快手被罚四亿，
+幽灵外卖没有地址，
+只有饥饿是真的。
+长鑫入股中兴，
+芯片在显微镜下握手，
+比政治家体面得多。
+英国首相想收回水务，
+水却早已渗进
+每一户人家的墙缝。</p>
+<p>我在雨巷里等一把伞，
+伞骨生锈，伞面漏光。
+霍尔木兹的雨未落，
+树影在岩石里
+继续它们的固执。
+不必问谁在说谎，
+时间会把账算清，
+像海水把油污
+一点点洗成盐。</p>
+<hr>
+<h3 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h3>
+<p><strong>市场行情（A股交易日）</strong></p>
+<ul>
+<li>上证指数 3627.66，+0.15%；深证成指 10853.66，+0.44%；沪深300 4003.41，+0.21%；两市成交 1.35 万亿，缩量 503 亿。</li>
+<li>恒生指数 21842.30，-0.38%。</li>
+<li>隔夜美股：纳指 +1.48%，标普500 +1.17%，道指 +0.43%，费城半导体 +5.99%。</li>
+<li>COMEX 黄金 3701.54，+1.72%；WTI 原油 79.12，+1.52%；离岸人民币 6.7143，-0.07%。</li>
+<li>中国 10 年期国债收益率 1.51%（-1bp）；美国 10 年期国债收益率 4.875%。</li>
+</ul>
+<p><strong>重点要闻</strong></p>
+<ol>
+<li><strong>地缘冲突升温</strong>：沙特拦截胡塞两枚弹道导弹，霍尔木兹海峡油轮遇袭；特朗普宣布封锁委内瑞拉油轮进港。</li>
+<li><strong>政治剧变</strong>：菲律宾副总统萨拉·杜特尔特弹劾案定罪，将被禁止担任公职；英国首相伯纳姆公布 10 年计划，拟收回水务、铁路等公用事业控制权。</li>
+<li><strong>监管与产业</strong>：市场监管总局罚没快手 4.17 亿元，因 3740 家“幽灵外卖”店铺无资质；长鑫存储 26.44 亿港元认购中兴通讯 H 股；美众院通过《联网汽车安全法案》，实质禁售中国智能汽车。</li>
+<li><strong>环境讽刺</strong>：FT 深度报道中国几十年植树造林计划的隐性生态成本——单一树种、地下水位下降、生物多样性丧失，存活率数据与实况背离。</li>
+</ol>
+<p><strong>随感</strong>
+今日最刺眼的反差不在涨跌，而在两组镜头的重叠：一面是导弹与油轮在海峡里写下的黑色几何，另一面是几十亿棵树在风沙里被迫学会向下生根。人类习惯用蓝图驯服地理，用指令驯服市场，用报表驯服自然——可导弹不读外交辞令，树根不认存活率 KPI，水分子更不在乎谁签了收回水务的命令。数字能钉住当下，钉不住明天。诗意或许比报告更诚实：它至少承认，雨还没落，账还没算清。</p>12:[["$","$L1b",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"className":"$undefined","children":[["$","span",null,{"className":"$undefined","children":"📂"}],[["$","$L1c","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"霍尔木兹的雨未落"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-17T00:00:00.000Z","children":"2026年12月17日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[881," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","现代诗",{"className":"page-module__y-5DuW__tag","children":"现代诗"}],["$","span","故障",{"className":"page-module__y-5DuW__tag","children":"故障"}],["$","span","树影",{"className":"page-module__y-5DuW__tag","children":"树影"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$1d"}}],["$","$L1e",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L1c",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L1f",null,{"headings":[{"level":3,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L20",null,{}]]
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+21:I[27201,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"IconMark"]
+15:null
+1a:[["$","title","0",{"children":"霍尔木兹的雨未落 | 流年石刻"}],["$","meta","1",{"name":"description","content":"一条海峡吞下两枚导弹， 火光在水面上折叠成 一只没人会读的信。 油轮倾侧时， 没有惊慌，只有 黑色的血慢慢铺开， 像墨在宣纸上认命。 另一端，有人在签署封锁令， 笔尖划过委内瑞拉的名字， 墨迹还没干， 加勒比海的风已托起 第一批空驶的船壳。…"}],["$","meta","2",{"property":"og:title","content":"霍尔木兹的雨未落"}],["$","meta","3",{"property":"og:description","content":"一条海峡吞下两枚导弹， 火光在水面上折叠成 一只没人会读的信。 油轮倾侧时， 没有惊慌，只有 黑色的血慢慢铺开， 像墨在宣纸上认命。 另一端，有人在签署封锁令， 笔尖划过委内瑞拉的名字， 墨迹还没干， 加勒比海的风已托起 第一批空驶的船壳。…"}],["$","meta","4",{"property":"og:url","content":"https://www.timeshike.com/article/2026-12-17-霍尔木兹的雨未落/"}],["$","meta","5",{"property":"og:type","content":"article"}],["$","meta","6",{"property":"article:published_time","content":"2026-12-17T00:00:00.000Z"}],["$","meta","7",{"property":"article:tag","content":"现代诗"}],["$","meta","8",{"property":"article:tag","content":"故障"}],["$","meta","9",{"property":"article:tag","content":"树影"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"霍尔木兹的雨未落"}],["$","meta","12",{"name":"twitter:description","content":"一条海峡吞下两枚导弹， 火光在水面上折叠成 一只没人会读的信。 油轮倾侧时， 没有惊慌，只有 黑色的血慢慢铺开， 像墨在宣纸上认命。 另一端，有人在签署封锁令， 笔尖划过委内瑞拉的名字， 墨迹还没干， 加勒比海的风已托起 第一批空驶的船壳。…"}],["$","link","13",{"rel":"shortcut icon","href":"/favicon.svg"}],["$","link","14",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","link","15",{"rel":"apple-touch-icon","href":"/favicon.svg"}],["$","$L21","16",{}]]
