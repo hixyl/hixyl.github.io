@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+8:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Taa8,<p>最近看到两条新闻，拼在一起，颇有意味。</p>
+<p>一说乌克兰的粮食，若要经白俄罗斯运出口，须先取得俄罗斯方面的批准。种粮的是农夫，吃粮的是各国百姓，能否运抵，却系于隔岸一人的点头。粮食原是大地与汗水的馈赠，如今变成了一张须盖章的许可证，盖章权不在产粮地，不在需粮地，而在第三者。</p>
+<p>二说假日将至，各方宣布圣诞与新年休战，四十八小时一段，炮声暂歇，导弹不落，仿佛战争也懂得挂日历，逢节便歇。和平被切成假日的碎片，人们在节日气氛里松一口气，好像休战即和平，好像炮声停歇即世间仁慈。可节日总有过尽，许可证总有被撕毁的一天；待假日收场，火药味仍会弥漫回原处。</p>
+<p>这有旧时“赦免”“恩典”的味道：上位者施予一口饭，下位者便当跪下感谢。而事实是，粮食不该被许可，和平不该被假日化，人的生计与生存，本不该系于他人的心情。</p>
+<p>世界总爱制造些象征性的节日和许可，让人忙着庆祝休战，却忘了追问：为何战争不该在节日之外也停止？为何一国之粮，要他人点头才能运出？我们太易被一纸休战令与一张假期日历安抚，以至于忘了真正的问题从未被回答。</p>
+<p>真正的和平，大概不是节日里的暂时安静，也不是经人许可后的粮船出港；而是无论节日与否、无论谁的许可，人们都能按耐住手中的火种，让粮食自由流动，不必在炮声中过日子。在此之前，所有的假期，不过是战争让渡出来的喘息。</p>
+<hr>
+<h3 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h3>
+<p><strong>（过去24小时内，路透社、美联社等报道）</strong></p>
+<ul>
+<li>路透社12月17至18日报道：白俄罗斯方面表示，美国若欲让乌克兰粮食经白俄罗斯出口，需先取得俄罗斯方面批准；一国粮运系于他人许可。</li>
+<li>近一日科技新闻：NASA 罗马空间望远镜在遮星技术上取得突破，可屏蔽超99.9999%的恒星光线，并拍摄到船底座星云全景；窥见深空，仍离日常很远。</li>
+</ul>
+<p><strong>随感</strong>
+今日最让我回味的，不是某条具体新闻，而是两条并置时生出的荒谬：粮食需要外邦点头才能出港，和平需要按假日切片才能暂停。我们越擅长制造“经许可的”与“节日限定的”安排，越易把真该追问的问题搁置。写到这里，总想起那种对辞令的戒备——任何美丽的说法，若掩盖了不自由的事实，便值得多想一想。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"经许可的和平"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-19T00:00:00.000Z","children":"2026年12月19日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[741," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","杂文",{"className":"page-module__y-5DuW__tag","children":"杂文"}],["$","span","和平",{"className":"page-module__y-5DuW__tag","children":"和平"}],["$","span","随感",{"className":"page-module__y-5DuW__tag","children":"随感"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":3,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Ys_LgvwBSkKJqTZtXJE7Y"}
+a:null
