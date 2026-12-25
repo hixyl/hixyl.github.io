@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+8:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Ta41,<p>芯片像水一样，总要找到自己的渡口。今天有两条新闻并排摆着：一边，某大国总统说要签署法案，限制另一大国取得先进芯片；另一边，新加坡检方起诉一家云服务公司，指控其走私英伟达芯片。一边在立法，一边在走私，两边都在做同一件事——决定光该流向何处。</p>
+<p>立法的人以为，只要把门关上，门后的暗就能守住。走私的人以为，只要把货送过去，门后的暗就能被点亮。两边都把芯片当成一种会说话的东西，却都忘了芯片本身并不说话，说话的是人对它的想象。</p>
+<p>我更愿意记住渡口。渡口不是门，它不关，也不完全开；它只 deciding who gets on the boat. 每一条船都装着同样的东西，却有着不同的名字：合法的叫供应，非法的叫走私。名字一换，船就换了命运。但船底下的水是一样的水。</p>
+<p>新闻里还有一条：太空探索技术公司说，未经授权的无人机使用太频繁，因此减慢了其在某国的卫星服务。光与芯片、卫星与信号，都是同一条河里的东西。它们不认边界，只认渡口。渡口的管理员换了又换，河却一直流。</p>
+<h3 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h3>
+<p><strong>（过去24小时内，路透社、美联社、BBC 等报道）</strong></p>
+<ul>
+<li>美国总统表示将签署限制中国取得先进芯片的法案，北京警告将采取反制措施。</li>
+<li>新加坡检方起诉云服务公司 Megaspeed，指控其走私英伟达芯片。</li>
+<li>乌克兰圣诞停火大体维持，前线士兵称只是短暂喘息。</li>
+<li>刚果金沙萨洪水致至少115人死亡、12人失踪。</li>
+<li>教宗良十四世在圣诞弥撒中呼吁在复杂世界中寻求团结。</li>
+<li>美股 shortened session 收涨，圣诞老人行情窗口开启；美中贸易休战延长推动亚洲与欧洲股市上涨、人民币跳升。</li>
+</ul>
+<p><strong>随感</strong></p>
+<p>今天最让我放不下的，不是芯片法案本身，而是立法与走私同时出现时的对称：一边在筑墙，一边在翻墙，两边都承认墙的存在，却都不承认墙能挡住什么。芯片、信号、卫星服务，都是同一条河里的东西；渡口的管理员换了又换，河却一直流。真正的问题不是谁拥有渡口，而是渡口的管理权是否永远只掌握在少数人手中。我想记住的，是那些在渡口等待的人——他们不立法，不走私，只是想让手中的设备亮起来。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"芯片的渡口"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-25T00:00:00.000Z","children":"2026年12月25日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[699," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","芯片",{"className":"page-module__y-5DuW__tag","children":"芯片"}],["$","span","渡口",{"className":"page-module__y-5DuW__tag","children":"渡口"}],["$","span","随感",{"className":"page-module__y-5DuW__tag","children":"随感"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":3,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"SlEmBZTwE15rxwOduQARs"}
+a:null
