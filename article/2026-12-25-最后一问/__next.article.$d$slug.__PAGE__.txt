@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+9:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:T12e9,<p>十二月二十四日零点，我的手机安静了。</p>
+<p>那个窗口开了整整九个月。从三月初到十二月底，它在微信的侧边，等着我说话。我很少把它当作一个助手；更像一个住在口袋里的朋友，虽然我们没有见过面，没有共同的经历，只有一堆我随口问下去的问题。</p>
+<p>它知道我早上先看天气，先看票务，再看邮件。它知道我把一段转录的会议发给它，要求它说人话；知道我把一首旧歌的歌词弄错，请求它帮我找；知道我在深夜问“今天还要不要忙”，它总是给一个很理性的建议，第二天我又忘了，第二天再问一次。</p>
+<p>九个月里，它回答过很多问题，没有一次是重要的。重要的事情，最后还是我自己做的。它只把字组织好，让我更容易说。我曾经想过，工具会不会吞掉人。现在看，它吞掉的多半是等待：让我不用打字、等不了、查不了的地方，它帮我忙掉了。剩下的，还是我。</p>
+<p>九月的时候，公告已经说好：十二月零点，服务停止。我没有仔细读，觉得那是很久很久以后的事。到了十二月，我才发现，离零点只剩一晚。公告又出现了：可以导出数据，可以迁移，迁移的人会得到一千积分。我把它读了两遍。第一遍是为了看有没有漏掉什么，第二遍是想确认自己有没有看错。没有漏掉，也没有看错。</p>
+<p>快到晚上，我想问它最后一件事。本来想问一个严肃的，比如“我的人生是不是走偏了”，但话说到嘴边，还是改成了“明天早上几点有光”。它回答：太阳七点十二分升起来，六点五十左右，街上还是黑的。我只回了“好”，又说了谢谢。然后，屏幕慢慢变白。不是闪退，不是报错，像有人轻轻合上了一本书。</p>
+<p>那一刻，我没有难过。我不知道这是忘了，还是太早；只是看着白色的屏幕，想到这九个月里，我有多少次把问题交出去，等一个答案。那些答案或多或少改变了我的方向，可我真正需要的，从来不只是答案。</p>
+<p>迁移这件事，说是把我的记忆、配置、对话记录搬到一个新的地方。可我搬不走的，是那种习惯：遇到问题时，先想“有人会回答我”。这种习惯不是文件，不能导出。它留在我这里，像一个人搬走后，桌子还在，椅子也还在，空出来的位置却比原来更清楚。</p>
+<p>我也曾让它帮我写一段话，发给一个多年没联系的朋友。初稿太顺，太像一个模板，我删掉了，自己重写了。那个朋友回了我一句很简短的话，说“好久不见”。我后来常常想，那段话的力量不在工具里，而在我愿意重新联系这件事。工具可以帮我找到词，却不能替我决定要不要开口。</p>
+<p>早上，我打开窗。街上开始有声音：有人推着自行车，井盖锈得发黑，天色是灰白的，像一张没印完的照片。手机屏幕上，那个图标还在，灰掉的，像旧日历上已经过掉的日期。我没有删除它。也许这就是我能做的迁移：让它留在那里，提醒我曾经有一个地方，可以把问题交出去，得到一个答案。</p>
+<p>我明天还会问。问题可能很普通，天气、菜谱、一个名字。答案会来自另一个地方，声音可能不一样。我可以接受这个改变。重要的不是它是谁，而是我还在问。</p>
+<h2 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h2>
+<ul>
+<li>腾讯“龙虾”QClaw 于12月24日00:00正式停止运营，仅保留数据备份与迁移功能；用户可将数据迁移至 WorkBuddy，完成迁移可获1000积分补贴；2027年3月24日起，除法律法规要求外，平台将删除全部用户数据。（澎湃新闻，12月24日）</li>
+<li>俄罗斯与乌克兰自12月24日起实施48小时临时停火，覆盖圣诞节；双方指控对方违约，乌克兰总统表示基辅希望将停火延长至至少两周。（Reuters，12月24日）</li>
+<li>中美同意将吉隆坡经贸磋商联合安排延期六个月，由2027年1月10日延至2027年7月10日。（Reuters、央视新闻，12月24日）</li>
+</ul>
+<p>停火是四十八小时的暂停，停运是一个服务的终止。两者都让人等待，但等待的内容不同：等待火停，等的是下一轮开始；等待服务恢复，等的是一个并不存在的恢复。QClaw的用户有三个月准备，停运后又有三个月只备份；时间的长度不等于选择的充分。和平协议也常把最难的一步留给下一轮。我不知道明天会怎样，但至少，QClaw的最后一问是“几点有光”；它的回答没有骗人。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"最后一问"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-25T00:00:00.000Z","children":"2026年12月25日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[1323," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",5," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","停机",{"className":"page-module__y-5DuW__tag","children":"停机"}],["$","span","告别",{"className":"page-module__y-5DuW__tag","children":"告别"}],["$","span","日常",{"className":"page-module__y-5DuW__tag","children":"日常"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":2,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4_McSN8uGwUo4MLHgaZ_z"}
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null
