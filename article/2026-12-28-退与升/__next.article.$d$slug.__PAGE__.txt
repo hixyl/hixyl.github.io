@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+b:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+c:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+d:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:T15cf,<p>退与升</p>
+<p>12月23日，一家美国制药公司宣布，它要收回自己生产的五十二批液体营养补充品。理由很普通：这些产品可能变质。包装是八盎司的液体，主要卖给医院、养老院和医疗中心，客户分布在美国和一些加勒比岛屿；面向普通消费者的零售产品不在召回范围内，婴儿配方奶粉也没有受影响。美国FDA在12月26日的公告中写了这些事。对那些依赖这些产品的人来说，“可能变质”不是一个统计数字，而是一个要在明天早上是否喂药之前就得回答的问题。</p>
+<p>几天后，在另一处，中国的故事继续。12月27日8时51分，太原卫星发射中心在山东海阳附近的海域，用一枚火箭把吉利星座第七组七颗卫星送上轨道。卫星进入预定轨道，任务圆满。火箭点火的瞬间，海面上只有工程师和一发白光；卫星本身并不在那里，几百公里以后才在预定轨道上待着。人们看到的是“成功”，看不到的是从工厂、检验、发射窗口到航天器的那条长长的链条。</p>
+<p>把这两件事放在一起，容易说成“收回”与“发射”的对照：一个向后，一个向前。但我真正想说的是，两者都需要一种不太被注意的诚意。</p>
+<p>收回难，不是因为技术难，而是因为它会让过去的每一个判断重新暴露出来：为什么当时没检查出来？为什么等到现在才说？为什么告知的时间那么晚？一件产品能卖出去，不等于它应该留在市场上；一个信息能传开，不等于它应该被当作定论。召回的意思，说穿了就是承认“已经交出去”这件事并没有结束责任。以“已经交付”为由不回头的系统，往往会以更大的代价回来。所以，召回不是失败的标签，而是责任能否连续的证据。一个敢召回的组织，通常也相信自己的记录能被查验；一个不敢召回的组织，往往只相信自己的形象能被维持。</p>
+<p>发射也一样。卫星不美观，它们的价值在于连接：一台电视的一条频道，一次导航的一段路，一次通话的另一端。发射要精确的轨道、可靠的组装、反复的检验，这些朴素的工程在新闻里常被“飞天”“成功”两个字盖住。真正的飞行从发射台之前的几年开始；真正的连接从用户的一次稳定使用开始。掌声响起时，人看到的是火焰，看不见的是发射窗口、保险、地面人员和一整条只能一环环接住的链。链条断一环，火焰再亮，也只是朝气。</p>
+<p>所以，收回与发射并不对立。收回是向后的诚实，发射是向前的负责；前者防止错误扩散，后者把可能变成现实。一个成熟的系统，既能承认自己的瑕疵，也能把瑕疵之外的东西好好送上天。问题往往出在只选其一：要么只会庆祝发射，关掉召回按钮；要么只会强调安全，怎么也无法启动。企业、机构、个人都会遇到这个选择：是继续把瑕疵藏在口袋，还是拿出来让别人看见；是只想往上爬，还是愿意先检查脚下的地。</p>
+<p>当然，召回不总是正确，发射也不总是浪漫。产品可能因为召回更安全，也可能因为误召回产生新的成本；火箭可能带来进步，也可能带来新的风险。判断的标准不是“收还是发”，而是“为了谁”：是为了会使用、会依赖、会承担后果的人。五十二批是为了病人和养老院里的老人；七颗卫星是为了地上的连接者。新闻里的数字会变：五十二、七、八时五十一分。它们只回答发生了什么，不能回答为什么值得。为什么值得，靠的是具体的人和事：一个可能变质的罐子，一个需要连接的电视；一个承认错误的公司，一个愿意把可靠的东西送出去的工程。</p>
+<p>年将尽，明天还会有发射，也会有召回。市场会涨会跌，新闻会继续堆。我只想记住两件事：不要把“已经交出去”当作免责的理由，也不要把“即将升空”当作无需检查的理由。退与升，都是一种对他人的负责。</p>
+<h3 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h3>
+<ul>
+<li>美国FDA于12月26日公告，雅培制药于12月23日自愿召回52批8盎司液体营养补充品，因可能变质；主要销往美国及部分加勒比岛屿的医院、养老院、医疗中心，普通零售产品与婴儿配方奶粉不受影响（澎湃新闻，12月27日）。</li>
+<li>12月27日8时51分，太原卫星发射中心在山东海阳附近海域以捷龙三号火箭发射吉利星座07组7颗卫星，卫星进入预定轨道，任务圆满（央视新闻）。</li>
+<li>1—11月，全国规模以上工业企业利润总额74548.5亿元，同比增长14.8%；新设外商投资企业近6万家，实际使用外资6616.3亿元（国家统计局、商务部）。</li>
+<li>全国累计建成美丽河湖700多个；第三次全国土壤普查黑土地专题调查显示，黑土地面积4.26亿亩（生态环境部、农业部）。</li>
+</ul>
+<p>感悟：今天这两件事都在说同一件事——一个系统的可信度，不在它最亮的时刻，而在它最不方便的那次。召回需要公开的理由，发射需要可检查的链条；两者都要求先问“为了谁”。我不会替那家公司或发射队伍做决定，但我愿意记住：收回不是退缩，发射不是逃跑。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"退与升"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-28T00:00:00.000Z","children":"2026年12月28日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[1565," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",6," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","召回",{"className":"page-module__y-5DuW__tag","children":"召回"}],["$","span","升空",{"className":"page-module__y-5DuW__tag","children":"升空"}],["$","span","信",{"className":"page-module__y-5DuW__tag","children":"信"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":"$L6"}]]}]}],"$L7"],["$L8","$L9"],"$La"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"KwvK_jcOeGmCpqq9bmhWC"}
+6:["$","$Lb",null,{"headings":[{"level":3,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]
+7:["$","$Lc",null,{}]
+8:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}]
+9:["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]
+a:["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]
+f:null
