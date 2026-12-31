@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+8:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Tca4,<p>日历上的三日</p>
+<p>十二月三十一日，烽火按日历停了一次。</p>
+<p>华盛顿的消息说，俄罗斯和乌克兰同意从新年前夕起停火四十八小时，换俘一千四百人，分两天进行。交战双方在停火开始前，又各自打了几轮：一处电站，一处居民楼，二十多人死在停火前夜，然后悬置——悬置到二〇二七年一月初东正教圣诞，再看。</p>
+<p>和平变成了日历上的标点。不是句号，是逗号；不是和解，是暂停。士兵们在战壕里查表，平民们在防空洞里掰手指，外交官们在电报里商定监督的细则。每个人都在等同一件事：停火之后，什么也不发生。</p>
+<p>我想起那些被“时间”悬置的命运，那些随笔里对日常的温柔凝视，那些写市井人家的淡定。但此刻没有市井，只有壕沟与日历。</p>
+<p>换俘的巴士开过冻土，母亲们在边境线两端等车牌号。一千四百个人，两千七百只眼睛，数着日历上的格子。有人回到被炮火夷平的家，有人回不到任何地方。俘虏交换不是和谈，它只是证明：人还能互相辨认，还能把活人交回给活人。</p>
+<p>停火能否延长，不在日历，在彼此不开火的耐心。上一次圣诞停火持续了四十八小时，结束后基辅再度挨导弹。这一次，基辅又在停火前夜被打，二十多人死亡。人们于是说：这不是和平，是喘息。</p>
+<p>喘息也有它的必要。运粮的车能开上路，孩子能在停电的房间里睡一个整觉，伤员能被抬出废墟。这些细小的事，比任何条约都更真实。</p>
+<p>命运被悬置时，人需要的不是大词，而是具体的活法：一顿饭、一盏灯、一夜不惊。和平不是宣言，是这些细小事情重新出现的可能性。</p>
+<p>新年第一个早晨，如果炮声没响，有人会以为和平来了；如果炮声响了，有人会再说下一次。日历翻不到永恒，只翻到下个月。和平也一样，不是签字笔下的条款，是每一天都选着不开火的决心。</p>
+<p>愿这三日，不仅是日历上的空白，也是某种开始。哪怕只是母亲们接到孩子的电话，哪怕只是防空警报没响过的一个清晨。</p>
+<h2 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h2>
+<p><strong>俄乌新年停火生效。</strong> 据法新社/美联社，美国斡旋的48小时停火于北京时间12月30日晚开始，双方将在30日至31日交换1400名战俘；停火前夜双方互射，造成20余人死亡。俄方已表示不排除按原计划恢复，下一波停火拟定东正教圣诞。我的判断：全面停火持续的概率不高，约三成；关键变量是监督机制与互不打击目标清单能否落地。日历上的停火，敌不过战壕里的一枪。</p>
+<p><strong>感悟。</strong> 和平不能靠日历续命，只能靠每一天的选择。一千四百个人走回家，比一千四百个条款更像和平的开头。真正的安全，不是让危险消失，是让危险不落在最不该承受的人身上。三日的空白，若能换来一个不惊的清晨，就算没有白过。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"日历上的三日"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2026-12-31T00:00:00.000Z","children":"2026年12月31日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[892," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","停火",{"className":"page-module__y-5DuW__tag","children":"停火"}],["$","span","和议",{"className":"page-module__y-5DuW__tag","children":"和议"}],["$","span","人心",{"className":"page-module__y-5DuW__tag","children":"人心"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":2,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"dVWkmdewAyLWzjXPRxEdI"}
+a:null
