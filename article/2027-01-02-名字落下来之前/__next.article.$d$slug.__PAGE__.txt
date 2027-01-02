@@ -1,0 +1,54 @@
+1:"$Sreact.fragment"
+2:I[23422,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+3:I[22016,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],""]
+5:I[34574,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+6:I[55132,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+7:I[71691,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/068fhd_usdoo4.js"],"default"]
+8:I[97367,["/_next/static/chunks/0kow723u7pjfg.js","/_next/static/chunks/0llxl2y1k~h2u.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/0qyji93gvu336.css","style"]
+4:Tb76,<p>名字落下来之前</p>
+<p>门还没关上，
+名字就落下来了。</p>
+<p>一个名字，
+从广播里、从屏幕里、
+从所有打开的门里落下来，
+像雨，
+像铁，
+像一枚被反复念起的字。</p>
+<p>门里的人
+还没来得及把名字读完，
+警笛已先于名字抵达。</p>
+<p>我们给行动一个名字，
+却给街上的行人
+什么也不给——
+他们只是“伤者”、“死者”，
+两个词之间，
+是整座城市的沉默。</p>
+<p>我在街上走，
+看见一个孩子
+把鞋穿反了。
+他不问警笛，
+他问：什么是同盟？</p>
+<p>我答不上来。
+我想说：同盟是
+两扇门同时打开，
+或同时关上；
+是名字之外，
+那个没有名字的日常。</p>
+<p>警笛响起，
+孩子把鞋穿正。
+门里的人
+把面包放回架子，
+把灯关掉，
+把白天收起。</p>
+<p>警笛停了，
+名字留在档案里；
+而沉默，
+被留在门里。</p>
+<h2 id="今日要闻与随感"><a href="#今日要闻与随感">今日要闻与随感</a></h2>
+<p><strong>美以对伊朗发动新一轮联合打击。</strong> 据美联社、路透社、CNN 及以色列军方通报，当地时间 1 月 1 日晚间至 2 日凌晨，美国与以色列对伊朗发动大规模空袭，打击目标包括伊朗军事指挥官、导弹发射场、防空系统及核相关设施；伊朗最高领袖哈梅内伊在马什哈德的掩体被击中，生死不明；伊朗随即以弹道导弹回击，以色列全境进入防空警戒，警笛长鸣，双方互射数十轮。美军动用了“炸弹之母”（MOAB）并出动 B-1B 轰炸机，特朗普称伊朗正图谋用化学武器与气溶胶芬太尼袭击美国人口中心，伊核与非常规武器威胁是此次行动的直接动因。伊朗宣布关闭领空，爆炸波及德黑兰、马什哈德、伊斯法罕、卡拉季、库姆等十余座城市。</p>
+<p><strong>特朗普对台湾表态引发台北回击。</strong> 特朗普在社交媒体称“几乎所有芯片都在中国（台湾！）制造”，台湾地区领导人赖清德回应“台湾是台湾，中国是中国”，强调台湾半导体产业是四十多年共同努力的成果，台积电在美投资证明两岸互不隶属。</p>
+<p><strong>美国多州人工智能立法 1 月 1 日起生效。</strong> 纽约 RAISE 法案与加州 AB 2713 同步生效，强制前沿模型开发者向州府报告关键安全事件、发布透明度报告，并要求大型平台披露内容来源数据；中国三项 AI 强制性国家标准同期落地。Anthropic 公布内部研发自动化达 51% 的 AL4 水平，预测最快明年中期出现有意义的递归自我改进。</p>
+<p><strong>感悟。</strong> 名字会先于炮火抵达人心，而人却只能在名字之后学会沉默。真正值得守护的不是同盟的代号，而是门里那个没有名字的日常——它没有被命名，却是一切名字的底座。</p>0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","article",null,{"className":"container page-module__y-5DuW__article-page","children":["$","div",null,{"className":"page-module__y-5DuW__article-layout","children":[["$","div",null,{"className":"page-module__y-5DuW__article-main","children":[["$","header",null,{"className":"page-module__y-5DuW__article-header","children":[["$","div",null,{"children":[["$","span",null,{"children":"📂"}],[["$","$L3","随笔",{"href":"/categories/%E9%9A%8F%E7%AC%94/","className":"page-module__y-5DuW__meta-link","children":"随笔"}]]]}],["$","h1",null,{"className":"page-module__y-5DuW__article-title","children":"名字落下来之前"}],["$","div",null,{"className":"page-module__y-5DuW__article-meta","children":[["$","time",null,{"dateTime":"2027-01-02T00:00:00.000Z","children":"2027年1月2日"}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":[771," 字"]}],["$","span",null,{"className":"page-module__y-5DuW__sep","children":"·"}],["$","span",null,{"children":["约 ",3," 分钟"]}]]}],["$","div",null,{"className":"page-module__y-5DuW__article-tags","children":[["$","span","战争",{"className":"page-module__y-5DuW__tag","children":"战争"}],["$","span","名字",{"className":"page-module__y-5DuW__tag","children":"名字"}],["$","span","城市",{"className":"page-module__y-5DuW__tag","children":"城市"}]]}]]}],["$","div",null,{"className":"prose page-module__y-5DuW__article-content","dangerouslySetInnerHTML":{"__html":"$4"}}],["$","$L5",null,{}],["$","div",null,{"className":"page-module__y-5DuW__article-footer","children":["$","$L3",null,{"href":"/articles/","className":"page-module__y-5DuW__back-link","children":"← 返回文章列表"}]}]]}],["$","aside",null,{"className":"page-module__y-5DuW__article-sidebar","children":["$","$L6",null,{"headings":[{"level":2,"id":"今日要闻与随感","text":"今日要闻与随感"}]}]}]]}]}],["$","$L7",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0qyji93gvu336.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/068fhd_usdoo4.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"V2YsmpIqDi9Y21czQRC9E"}
+a:null
